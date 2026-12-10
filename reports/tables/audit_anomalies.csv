@@ -1,0 +1,109 @@
+Date,ProvinceName,CommodityName,MarketType,OriginalPrice,LowerBound,UpperBound,Reason
+2023-04-10,Bali,Telur Ayam,Pasar Modern,116500.0,10000.0,80000.0,above_domain_bound
+2022-10-05,Gorontalo,Daging Sapi,Pasar Modern,16900.0,40000.0,300000.0,below_domain_bound
+2022-10-06,Gorontalo,Daging Sapi,Pasar Modern,16900.0,40000.0,300000.0,below_domain_bound
+2022-10-07,Gorontalo,Daging Sapi,Pasar Modern,16900.0,40000.0,300000.0,below_domain_bound
+2022-10-08,Gorontalo,Daging Sapi,Pasar Modern,16900.0,40000.0,300000.0,below_domain_bound
+2022-10-09,Gorontalo,Daging Sapi,Pasar Modern,16900.0,40000.0,300000.0,below_domain_bound
+2022-10-10,Gorontalo,Daging Sapi,Pasar Modern,16900.0,40000.0,300000.0,below_domain_bound
+2022-10-11,Gorontalo,Daging Sapi,Pasar Modern,16900.0,40000.0,300000.0,below_domain_bound
+2024-04-17,Kalimantan Selatan,Gula Pasir,Pasar Modern,32199.999999999996,6000.0,60000.0,linear_ramp_to_outlier
+2024-04-18,Kalimantan Selatan,Gula Pasir,Pasar Modern,46900.0,6000.0,60000.0,linear_ramp_to_outlier
+2024-04-19,Kalimantan Selatan,Gula Pasir,Pasar Modern,61600.0,6000.0,60000.0,above_domain_bound
+2024-04-22,Kalimantan Selatan,Gula Pasir,Pasar Modern,76300.0,6000.0,60000.0,above_domain_bound
+2024-04-23,Kalimantan Selatan,Gula Pasir,Pasar Modern,91000.0,6000.0,60000.0,above_domain_bound
+2024-04-24,Kalimantan Selatan,Gula Pasir,Pasar Modern,105700.0,6000.0,60000.0,above_domain_bound
+2024-04-25,Kalimantan Selatan,Gula Pasir,Pasar Modern,120400.0,6000.0,60000.0,above_domain_bound
+2024-04-26,Kalimantan Selatan,Gula Pasir,Pasar Modern,135100.0,6000.0,60000.0,above_domain_bound
+2024-04-27,Kalimantan Selatan,Gula Pasir,Pasar Modern,149800.0,6000.0,60000.0,above_domain_bound
+2024-04-28,Kalimantan Selatan,Gula Pasir,Pasar Modern,164500.0,6000.0,60000.0,above_domain_bound
+2024-04-29,Kalimantan Selatan,Gula Pasir,Pasar Modern,179200.0,6000.0,60000.0,above_domain_bound
+2024-04-30,Kalimantan Selatan,Gula Pasir,Pasar Modern,193900.0,6000.0,60000.0,above_domain_bound
+2024-05-01,Kalimantan Selatan,Gula Pasir,Pasar Modern,208600.0,6000.0,60000.0,above_domain_bound
+2024-05-02,Kalimantan Selatan,Gula Pasir,Pasar Modern,223300.0,6000.0,60000.0,above_domain_bound
+2024-05-03,Kalimantan Selatan,Gula Pasir,Pasar Modern,238000.0,6000.0,60000.0,above_domain_bound
+2024-05-04,Kalimantan Selatan,Gula Pasir,Pasar Modern,252700.0,6000.0,60000.0,above_domain_bound
+2024-05-05,Kalimantan Selatan,Gula Pasir,Pasar Modern,267400.0,6000.0,60000.0,above_domain_bound
+2024-05-06,Kalimantan Selatan,Gula Pasir,Pasar Modern,282100.0,6000.0,60000.0,above_domain_bound
+2024-05-07,Kalimantan Selatan,Gula Pasir,Pasar Modern,296800.0,6000.0,60000.0,above_domain_bound
+2024-05-08,Kalimantan Selatan,Gula Pasir,Pasar Modern,311500.0,6000.0,60000.0,above_domain_bound
+2024-05-09,Kalimantan Selatan,Gula Pasir,Pasar Modern,326200.0,6000.0,60000.0,above_domain_bound
+2024-05-10,Kalimantan Selatan,Gula Pasir,Pasar Modern,340900.0,6000.0,60000.0,above_domain_bound
+2024-05-11,Kalimantan Selatan,Gula Pasir,Pasar Modern,355600.0,6000.0,60000.0,above_domain_bound
+2024-05-12,Kalimantan Selatan,Gula Pasir,Pasar Modern,370300.0,6000.0,60000.0,above_domain_bound
+2024-05-13,Kalimantan Selatan,Gula Pasir,Pasar Modern,385000.0,6000.0,60000.0,above_domain_bound
+2024-05-14,Kalimantan Selatan,Gula Pasir,Pasar Modern,399700.0,6000.0,60000.0,above_domain_bound
+2024-05-15,Kalimantan Selatan,Gula Pasir,Pasar Modern,414400.0,6000.0,60000.0,above_domain_bound
+2024-05-16,Kalimantan Selatan,Gula Pasir,Pasar Modern,429100.0,6000.0,60000.0,above_domain_bound
+2024-05-17,Kalimantan Selatan,Gula Pasir,Pasar Modern,443800.0,6000.0,60000.0,above_domain_bound
+2024-05-18,Kalimantan Selatan,Gula Pasir,Pasar Modern,458500.0,6000.0,60000.0,above_domain_bound
+2024-05-19,Kalimantan Selatan,Gula Pasir,Pasar Modern,473200.0,6000.0,60000.0,above_domain_bound
+2024-05-20,Kalimantan Selatan,Gula Pasir,Pasar Modern,487900.0,6000.0,60000.0,above_domain_bound
+2024-05-21,Kalimantan Selatan,Gula Pasir,Pasar Modern,502600.0,6000.0,60000.0,above_domain_bound
+2024-05-22,Kalimantan Selatan,Gula Pasir,Pasar Modern,517300.0,6000.0,60000.0,above_domain_bound
+2024-05-23,Kalimantan Selatan,Gula Pasir,Pasar Modern,532000.0,6000.0,60000.0,above_domain_bound
+2024-05-24,Kalimantan Selatan,Gula Pasir,Pasar Modern,546700.0,6000.0,60000.0,above_domain_bound
+2024-05-25,Kalimantan Selatan,Gula Pasir,Pasar Modern,561400.0,6000.0,60000.0,above_domain_bound
+2024-05-26,Kalimantan Selatan,Gula Pasir,Pasar Modern,576100.0,6000.0,60000.0,above_domain_bound
+2024-05-27,Kalimantan Selatan,Gula Pasir,Pasar Modern,590800.0,6000.0,60000.0,above_domain_bound
+2024-05-28,Kalimantan Selatan,Gula Pasir,Pasar Modern,605500.0,6000.0,60000.0,above_domain_bound
+2024-05-29,Kalimantan Selatan,Gula Pasir,Pasar Modern,605500.0,6000.0,60000.0,above_domain_bound
+2024-05-30,Kalimantan Selatan,Gula Pasir,Pasar Modern,605500.0,6000.0,60000.0,above_domain_bound
+2024-05-31,Kalimantan Selatan,Gula Pasir,Pasar Modern,605500.0,6000.0,60000.0,above_domain_bound
+2024-06-01,Kalimantan Selatan,Gula Pasir,Pasar Modern,605500.0,6000.0,60000.0,above_domain_bound
+2024-06-02,Kalimantan Selatan,Gula Pasir,Pasar Modern,605500.0,6000.0,60000.0,above_domain_bound
+2024-06-03,Kalimantan Selatan,Gula Pasir,Pasar Modern,605500.0,6000.0,60000.0,above_domain_bound
+2024-06-04,Kalimantan Selatan,Gula Pasir,Pasar Modern,605500.0,6000.0,60000.0,above_domain_bound
+2024-05-28,Kalimantan Selatan,Telur Ayam,Pasar Modern,93800.0,10000.0,80000.0,above_domain_bound
+2024-05-29,Kalimantan Selatan,Telur Ayam,Pasar Modern,93800.0,10000.0,80000.0,above_domain_bound
+2024-05-30,Kalimantan Selatan,Telur Ayam,Pasar Modern,93800.0,10000.0,80000.0,above_domain_bound
+2024-01-03,Kalimantan Utara,Daging Ayam,Pasar Modern,3500.0,10000.0,120000.0,below_domain_bound
+2024-01-04,Kalimantan Utara,Daging Ayam,Pasar Modern,3500.0,10000.0,120000.0,below_domain_bound
+2024-01-05,Kalimantan Utara,Daging Ayam,Pasar Modern,3500.0,10000.0,120000.0,below_domain_bound
+2024-01-06,Kalimantan Utara,Daging Ayam,Pasar Modern,3500.0,10000.0,120000.0,below_domain_bound
+2024-01-07,Kalimantan Utara,Daging Ayam,Pasar Modern,3500.0,10000.0,120000.0,below_domain_bound
+2024-01-08,Kalimantan Utara,Daging Ayam,Pasar Modern,3500.0,10000.0,120000.0,below_domain_bound
+2024-01-09,Kalimantan Utara,Daging Ayam,Pasar Modern,3500.0,10000.0,120000.0,below_domain_bound
+2022-09-20,Papua,Telur Ayam,Pasar Tradisional,81250.0,10000.0,80000.0,above_domain_bound
+2022-11-25,Sulawesi Tengah,Telur Ayam,Produsen,86500.0,10000.0,80000.0,above_domain_bound
+2022-11-26,Sulawesi Tengah,Telur Ayam,Produsen,86500.0,10000.0,80000.0,above_domain_bound
+2022-11-27,Sulawesi Tengah,Telur Ayam,Produsen,86500.0,10000.0,80000.0,above_domain_bound
+2022-11-28,Sulawesi Tengah,Telur Ayam,Produsen,86500.0,10000.0,80000.0,above_domain_bound
+2022-11-29,Sulawesi Tengah,Telur Ayam,Produsen,86500.0,10000.0,80000.0,above_domain_bound
+2022-11-30,Sulawesi Tengah,Telur Ayam,Produsen,86500.0,10000.0,80000.0,above_domain_bound
+2022-12-01,Sulawesi Tengah,Telur Ayam,Produsen,86500.0,10000.0,80000.0,above_domain_bound
+2022-12-02,Sulawesi Tengah,Telur Ayam,Produsen,86500.0,10000.0,80000.0,above_domain_bound
+2022-12-03,Sulawesi Tengah,Telur Ayam,Produsen,86500.0,10000.0,80000.0,above_domain_bound
+2022-12-04,Sulawesi Tengah,Telur Ayam,Produsen,86500.0,10000.0,80000.0,above_domain_bound
+2022-12-05,Sulawesi Tengah,Telur Ayam,Produsen,86500.0,10000.0,80000.0,above_domain_bound
+2022-12-06,Sulawesi Tengah,Telur Ayam,Produsen,86500.0,10000.0,80000.0,above_domain_bound
+2022-12-07,Sulawesi Tengah,Telur Ayam,Produsen,86500.0,10000.0,80000.0,above_domain_bound
+2022-12-08,Sulawesi Tengah,Telur Ayam,Produsen,86500.0,10000.0,80000.0,above_domain_bound
+2022-12-09,Sulawesi Tengah,Telur Ayam,Produsen,86500.0,10000.0,80000.0,above_domain_bound
+2022-12-10,Sulawesi Tengah,Telur Ayam,Produsen,86500.0,10000.0,80000.0,above_domain_bound
+2022-12-11,Sulawesi Tengah,Telur Ayam,Produsen,86500.0,10000.0,80000.0,above_domain_bound
+2022-12-12,Sulawesi Tengah,Telur Ayam,Produsen,86500.0,10000.0,80000.0,above_domain_bound
+2022-12-13,Sulawesi Tengah,Telur Ayam,Produsen,86500.0,10000.0,80000.0,above_domain_bound
+2022-12-14,Sulawesi Tengah,Telur Ayam,Produsen,86500.0,10000.0,80000.0,above_domain_bound
+2022-12-15,Sulawesi Tengah,Telur Ayam,Produsen,86500.0,10000.0,80000.0,above_domain_bound
+2022-12-16,Sulawesi Tengah,Telur Ayam,Produsen,86500.0,10000.0,80000.0,above_domain_bound
+2022-12-17,Sulawesi Tengah,Telur Ayam,Produsen,86500.0,10000.0,80000.0,above_domain_bound
+2022-12-18,Sulawesi Tengah,Telur Ayam,Produsen,86500.0,10000.0,80000.0,above_domain_bound
+2022-12-19,Sulawesi Tengah,Telur Ayam,Produsen,86500.0,10000.0,80000.0,above_domain_bound
+2022-12-20,Sulawesi Tengah,Telur Ayam,Produsen,86500.0,10000.0,80000.0,above_domain_bound
+2022-12-21,Sulawesi Tengah,Telur Ayam,Produsen,86500.0,10000.0,80000.0,above_domain_bound
+2022-12-22,Sulawesi Tengah,Telur Ayam,Produsen,86500.0,10000.0,80000.0,above_domain_bound
+2025-02-05,Sumatera Selatan,Beras,Pasar Modern,69000.0,4000.0,45000.0,above_domain_bound
+2025-02-06,Sumatera Selatan,Beras,Pasar Modern,69000.0,4000.0,45000.0,above_domain_bound
+2025-02-07,Sumatera Selatan,Beras,Pasar Modern,69000.0,4000.0,45000.0,above_domain_bound
+2025-02-08,Sumatera Selatan,Beras,Pasar Modern,69000.0,4000.0,45000.0,above_domain_bound
+2025-02-09,Sumatera Selatan,Beras,Pasar Modern,69000.0,4000.0,45000.0,above_domain_bound
+2025-02-10,Sumatera Selatan,Beras,Pasar Modern,69000.0,4000.0,45000.0,above_domain_bound
+2025-02-11,Sumatera Selatan,Beras,Pasar Modern,69000.0,4000.0,45000.0,above_domain_bound
+2025-02-12,Sumatera Selatan,Beras,Pasar Modern,68700.0,4000.0,45000.0,above_domain_bound
+2025-02-13,Sumatera Selatan,Beras,Pasar Modern,68700.0,4000.0,45000.0,above_domain_bound
+2025-02-14,Sumatera Selatan,Beras,Pasar Modern,68700.0,4000.0,45000.0,above_domain_bound
+2025-02-15,Sumatera Selatan,Beras,Pasar Modern,68700.0,4000.0,45000.0,above_domain_bound
+2025-02-16,Sumatera Selatan,Beras,Pasar Modern,68700.0,4000.0,45000.0,above_domain_bound
+2025-02-17,Sumatera Selatan,Beras,Pasar Modern,68700.0,4000.0,45000.0,above_domain_bound
+2025-02-18,Sumatera Selatan,Beras,Pasar Modern,68700.0,4000.0,45000.0,above_domain_bound

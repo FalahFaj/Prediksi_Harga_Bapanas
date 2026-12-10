@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+konteks.md
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large binary artifacts (uncomment if you don't want to commit them)
+# data/processed/*.parquet
+# artifacts/models/*.joblib

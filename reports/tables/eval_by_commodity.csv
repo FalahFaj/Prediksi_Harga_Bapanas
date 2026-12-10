@@ -1,0 +1,41 @@
+CommodityName,Model,N_Samples,MAE_Rp,RMSE_Rp,MAPE_Pct
+Bawang Merah,XGBoost,8556,306.0,1317.5,0.6348
+Bawang Merah,LightGBM,8556,306.11,1317.46,0.6351
+Bawang Merah,Naive (Lag-1),8556,311.58,1321.89,0.6468
+Bawang Merah,Seasonal Naive (Lag-7),8556,1837.72,3602.52,3.8283
+Bawang Putih,XGBoost,6440,136.25,652.83,0.3173
+Bawang Putih,LightGBM,6440,136.32,652.88,0.3175
+Bawang Putih,Naive (Lag-1),6440,137.66,653.52,0.3209
+Bawang Putih,Seasonal Naive (Lag-7),6440,725.22,1678.27,1.6353
+Beras,LightGBM,9200,8.51,65.9,0.0559
+Beras,XGBoost,9200,8.53,65.91,0.0561
+Beras,Naive (Lag-1),9200,8.57,65.97,0.0563
+Beras,Seasonal Naive (Lag-7),9200,48.97,166.89,0.3239
+Cabai Merah,LightGBM,9292,663.73,2611.71,1.3944
+Cabai Merah,XGBoost,9292,665.2,2613.59,1.3979
+Cabai Merah,Naive (Lag-1),9292,676.68,2625.36,1.4217
+Cabai Merah,Seasonal Naive (Lag-7),9292,3703.09,7321.42,8.227
+Cabai Rawit,LightGBM,9200,853.51,3677.71,1.4038
+Cabai Rawit,XGBoost,9200,860.17,3683.38,1.4168
+Cabai Rawit,Naive (Lag-1),9200,871.5,3691.41,1.437
+Cabai Rawit,Seasonal Naive (Lag-7),9200,4964.16,10279.26,8.264
+Daging Ayam,LightGBM,9108,150.24,716.82,0.36
+Daging Ayam,XGBoost,9108,150.56,716.18,0.3608
+Daging Ayam,Naive (Lag-1),9108,151.59,718.07,0.3631
+Daging Ayam,Seasonal Naive (Lag-7),9108,787.9,1885.93,1.9372
+Daging Sapi,LightGBM,8832,129.18,1181.04,0.0821
+Daging Sapi,Naive (Lag-1),8832,130.3,1182.22,0.0829
+Daging Sapi,XGBoost,8832,130.79,1181.17,0.0831
+Daging Sapi,Seasonal Naive (Lag-7),8832,727.64,2985.74,0.4615
+Gula Pasir,LightGBM,7544,10.82,179.36,0.0448
+Gula Pasir,XGBoost,7544,10.83,179.34,0.0448
+Gula Pasir,Naive (Lag-1),7544,10.91,179.39,0.0453
+Gula Pasir,Seasonal Naive (Lag-7),7544,53.46,351.42,0.2425
+Minyak Goreng,XGBoost,7636,14.07,103.45,0.0653
+Minyak Goreng,LightGBM,7636,14.09,103.45,0.0654
+Minyak Goreng,Naive (Lag-1),7636,14.17,103.52,0.0657
+Minyak Goreng,Seasonal Naive (Lag-7),7636,80.16,274.11,0.37
+Telur Ayam,LightGBM,9292,71.62,438.58,0.2165
+Telur Ayam,XGBoost,9292,71.85,438.85,0.2173
+Telur Ayam,Naive (Lag-1),9292,72.62,439.0,0.2197
+Telur Ayam,Seasonal Naive (Lag-7),9292,391.94,978.28,1.1924

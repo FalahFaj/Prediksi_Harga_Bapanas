@@ -1,0 +1,17 @@
+Horizon,Model,N_Samples,MAE_Rp,RMSE_Rp,MAPE_Pct
+Horizon 1–7 Hari (Avg),Naive (Lag-1),19425,635.24,2508.02,1.1554
+Horizon 1–7 Hari (Avg),Seasonal Naive (Lag-7),19425,1104.77,3502.81,1.9128
+Horizon 1–7 Hari (Avg),LightGBM,19425,629.45,2495.04,1.1423
+Horizon 1–7 Hari (Avg),XGBoost,19425,633.18,2501.95,1.1497
+Exact H+7,Naive (Lag-1),2775,1115.97,3377.13,2.0161
+Exact H+7,Seasonal Naive (Lag-7),2775,1115.97,3377.13,2.0161
+Exact H+7,LightGBM,2775,1107.57,3359.07,1.9973
+Exact H+7,XGBoost,2775,1112.64,3368.28,2.0078
+Horizon 1–30 Hari (Avg),Naive (Lag-1),83250,2483.06,6724.81,5.3305
+Horizon 1–30 Hari (Avg),Seasonal Naive (Lag-7),83250,2751.94,7044.38,5.7513
+Horizon 1–30 Hari (Avg),LightGBM,83250,2476.47,6711.58,5.3131
+Horizon 1–30 Hari (Avg),XGBoost,83250,2479.58,6712.96,5.3218
+Exact H+30,Naive (Lag-1),2775,4270.98,9757.09,8.9801
+Exact H+30,Seasonal Naive (Lag-7),2775,4404.86,9907.18,9.1037
+Exact H+30,LightGBM,2775,4264.7,9735.97,8.9607
+Exact H+30,XGBoost,2775,4268.4,9739.24,8.9719

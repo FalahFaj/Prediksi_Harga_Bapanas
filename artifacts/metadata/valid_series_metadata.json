@@ -1,0 +1,4688 @@
+{
+  "min_date": "2022-01-01",
+  "max_date": "2026-02-12",
+  "total_calendar_days": 1504,
+  "total_theoretical_series": 1020,
+  "total_kept_series": 925,
+  "total_dropped_series": 95,
+  "provinces": [
+    "Aceh",
+    "Bali",
+    "Banten",
+    "Bengkulu",
+    "DI Yogyakarta",
+    "DKI Jakarta",
+    "Gorontalo",
+    "Jambi",
+    "Jawa Barat",
+    "Jawa Tengah",
+    "Jawa Timur",
+    "Kalimantan Barat",
+    "Kalimantan Selatan",
+    "Kalimantan Tengah",
+    "Kalimantan Timur",
+    "Kalimantan Utara",
+    "Kepulauan Bangka Belitung",
+    "Kepulauan Riau",
+    "Lampung",
+    "Maluku",
+    "Maluku Utara",
+    "Nusa Tenggara Barat",
+    "Nusa Tenggara Timur",
+    "Papua",
+    "Papua Barat",
+    "Riau",
+    "Sulawesi Barat",
+    "Sulawesi Selatan",
+    "Sulawesi Tengah",
+    "Sulawesi Tenggara",
+    "Sulawesi Utara",
+    "Sumatera Barat",
+    "Sumatera Selatan",
+    "Sumatera Utara"
+  ],
+  "commodities": [
+    "Bawang Merah",
+    "Bawang Putih",
+    "Beras",
+    "Cabai Merah",
+    "Cabai Rawit",
+    "Daging Ayam",
+    "Daging Sapi",
+    "Gula Pasir",
+    "Minyak Goreng",
+    "Telur Ayam"
+  ],
+  "market_types": [
+    "Pasar Modern",
+    "Pasar Tradisional",
+    "Produsen"
+  ],
+  "valid_combinations": [
+    {
+      "ProvinceName": "Aceh",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Aceh",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Aceh",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Aceh",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Aceh",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Aceh",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Aceh",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Aceh",
+      "CommodityName": "Beras",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Aceh",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Aceh",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Aceh",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Aceh",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Aceh",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Aceh",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Aceh",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Aceh",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Aceh",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Aceh",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Aceh",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Aceh",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Aceh",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Aceh",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Aceh",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Aceh",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Aceh",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Aceh",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Aceh",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Bali",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Bali",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Bali",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Bali",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Bali",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Bali",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Bali",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Bali",
+      "CommodityName": "Beras",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Bali",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Bali",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Bali",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Bali",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Bali",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Bali",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Bali",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Bali",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Bali",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Bali",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Bali",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Bali",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Bali",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Bali",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Bali",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Bali",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Bali",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Bali",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Bali",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Banten",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Banten",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Banten",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Banten",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Banten",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Banten",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Banten",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Banten",
+      "CommodityName": "Beras",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Banten",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Banten",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Banten",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Banten",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Banten",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Banten",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Banten",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Banten",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Banten",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Banten",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Banten",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Banten",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Banten",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Banten",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Banten",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Banten",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Banten",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Banten",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Banten",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Banten",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Banten",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Bengkulu",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Bengkulu",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Bengkulu",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Bengkulu",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Bengkulu",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Bengkulu",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Bengkulu",
+      "CommodityName": "Beras",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Bengkulu",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Bengkulu",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Bengkulu",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Bengkulu",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Bengkulu",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Bengkulu",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Bengkulu",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Bengkulu",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Bengkulu",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Bengkulu",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Bengkulu",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Bengkulu",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Bengkulu",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Bengkulu",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Bengkulu",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Bengkulu",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Bengkulu",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Bengkulu",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Bengkulu",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "DI Yogyakarta",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "DI Yogyakarta",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "DI Yogyakarta",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "DI Yogyakarta",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "DI Yogyakarta",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "DI Yogyakarta",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "DI Yogyakarta",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "DI Yogyakarta",
+      "CommodityName": "Beras",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "DI Yogyakarta",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "DI Yogyakarta",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "DI Yogyakarta",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "DI Yogyakarta",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "DI Yogyakarta",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "DI Yogyakarta",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "DI Yogyakarta",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "DI Yogyakarta",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "DI Yogyakarta",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "DI Yogyakarta",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "DI Yogyakarta",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "DI Yogyakarta",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "DI Yogyakarta",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "DI Yogyakarta",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "DI Yogyakarta",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "DI Yogyakarta",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "DI Yogyakarta",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "DI Yogyakarta",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "DI Yogyakarta",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "DI Yogyakarta",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "DKI Jakarta",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "DKI Jakarta",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "DKI Jakarta",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "DKI Jakarta",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "DKI Jakarta",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "DKI Jakarta",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "DKI Jakarta",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "DKI Jakarta",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "DKI Jakarta",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "DKI Jakarta",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "DKI Jakarta",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "DKI Jakarta",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "DKI Jakarta",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "DKI Jakarta",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "DKI Jakarta",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "DKI Jakarta",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "DKI Jakarta",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "DKI Jakarta",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "DKI Jakarta",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "DKI Jakarta",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Gorontalo",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Gorontalo",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Gorontalo",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Gorontalo",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Gorontalo",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Gorontalo",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Gorontalo",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Gorontalo",
+      "CommodityName": "Beras",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Gorontalo",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Gorontalo",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Gorontalo",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Gorontalo",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Gorontalo",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Gorontalo",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Gorontalo",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Gorontalo",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Gorontalo",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Gorontalo",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Gorontalo",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Gorontalo",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Gorontalo",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Gorontalo",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Gorontalo",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Gorontalo",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Gorontalo",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Gorontalo",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Gorontalo",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Gorontalo",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Gorontalo",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Jambi",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Jambi",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Jambi",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Jambi",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Jambi",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Jambi",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Jambi",
+      "CommodityName": "Beras",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Jambi",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Jambi",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Jambi",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Jambi",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Jambi",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Jambi",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Jambi",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Jambi",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Jambi",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Jambi",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Jambi",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Jambi",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Jambi",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Jambi",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Jambi",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Jambi",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Jambi",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Jambi",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Jambi",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Jawa Barat",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Jawa Barat",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Jawa Barat",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Jawa Barat",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Jawa Barat",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Jawa Barat",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Jawa Barat",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Jawa Barat",
+      "CommodityName": "Beras",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Jawa Barat",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Jawa Barat",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Jawa Barat",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Jawa Barat",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Jawa Barat",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Jawa Barat",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Jawa Barat",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Jawa Barat",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Jawa Barat",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Jawa Barat",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Jawa Barat",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Jawa Barat",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Jawa Barat",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Jawa Barat",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Jawa Barat",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Jawa Barat",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Jawa Barat",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Jawa Barat",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Jawa Barat",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Jawa Barat",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Jawa Barat",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Jawa Tengah",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Jawa Tengah",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Jawa Tengah",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Jawa Tengah",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Jawa Tengah",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Jawa Tengah",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Jawa Tengah",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Jawa Tengah",
+      "CommodityName": "Beras",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Jawa Tengah",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Jawa Tengah",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Jawa Tengah",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Jawa Tengah",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Jawa Tengah",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Jawa Tengah",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Jawa Tengah",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Jawa Tengah",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Jawa Tengah",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Jawa Tengah",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Jawa Tengah",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Jawa Tengah",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Jawa Tengah",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Jawa Tengah",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Jawa Tengah",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Jawa Tengah",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Jawa Tengah",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Jawa Tengah",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Jawa Tengah",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Jawa Tengah",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Jawa Tengah",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Jawa Timur",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Jawa Timur",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Jawa Timur",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Jawa Timur",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Jawa Timur",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Jawa Timur",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Jawa Timur",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Jawa Timur",
+      "CommodityName": "Beras",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Jawa Timur",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Jawa Timur",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Jawa Timur",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Jawa Timur",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Jawa Timur",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Jawa Timur",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Jawa Timur",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Jawa Timur",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Jawa Timur",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Jawa Timur",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Jawa Timur",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Jawa Timur",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Jawa Timur",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Jawa Timur",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Jawa Timur",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Jawa Timur",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Jawa Timur",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Jawa Timur",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Jawa Timur",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Jawa Timur",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Jawa Timur",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kalimantan Barat",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Barat",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Barat",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Barat",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Barat",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Barat",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Barat",
+      "CommodityName": "Beras",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kalimantan Barat",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Barat",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Barat",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kalimantan Barat",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Barat",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Barat",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kalimantan Barat",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Barat",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Barat",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kalimantan Barat",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Barat",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Barat",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kalimantan Barat",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Barat",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Barat",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Barat",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Barat",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Barat",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Barat",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kalimantan Selatan",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Selatan",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Selatan",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kalimantan Selatan",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Selatan",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Selatan",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Selatan",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Selatan",
+      "CommodityName": "Beras",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kalimantan Selatan",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Selatan",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Selatan",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kalimantan Selatan",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Selatan",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Selatan",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kalimantan Selatan",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Selatan",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Selatan",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kalimantan Selatan",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Selatan",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Selatan",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kalimantan Selatan",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Selatan",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Selatan",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Selatan",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Selatan",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kalimantan Selatan",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Selatan",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Selatan",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kalimantan Tengah",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Tengah",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Tengah",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Tengah",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Tengah",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Tengah",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Tengah",
+      "CommodityName": "Beras",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kalimantan Tengah",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Tengah",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Tengah",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kalimantan Tengah",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Tengah",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Tengah",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kalimantan Tengah",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Tengah",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Tengah",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kalimantan Tengah",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Tengah",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Tengah",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kalimantan Tengah",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Tengah",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Tengah",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kalimantan Tengah",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Tengah",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Tengah",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kalimantan Tengah",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Tengah",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Tengah",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kalimantan Timur",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Timur",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Timur",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Timur",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Timur",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Timur",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Timur",
+      "CommodityName": "Beras",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kalimantan Timur",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Timur",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Timur",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kalimantan Timur",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Timur",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Timur",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kalimantan Timur",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Timur",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Timur",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kalimantan Timur",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Timur",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Timur",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kalimantan Timur",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Timur",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Timur",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Timur",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Timur",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Timur",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Timur",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kalimantan Utara",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Utara",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Utara",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kalimantan Utara",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Utara",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Utara",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kalimantan Utara",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Utara",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Utara",
+      "CommodityName": "Beras",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kalimantan Utara",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Utara",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Utara",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kalimantan Utara",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Utara",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Utara",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kalimantan Utara",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Utara",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Utara",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kalimantan Utara",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Utara",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kalimantan Utara",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Utara",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Utara",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kalimantan Utara",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Utara",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Utara",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kalimantan Utara",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kalimantan Utara",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kalimantan Utara",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kepulauan Bangka Belitung",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kepulauan Bangka Belitung",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kepulauan Bangka Belitung",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kepulauan Bangka Belitung",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kepulauan Bangka Belitung",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kepulauan Bangka Belitung",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kepulauan Bangka Belitung",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kepulauan Bangka Belitung",
+      "CommodityName": "Beras",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kepulauan Bangka Belitung",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kepulauan Bangka Belitung",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kepulauan Bangka Belitung",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kepulauan Bangka Belitung",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kepulauan Bangka Belitung",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kepulauan Bangka Belitung",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kepulauan Bangka Belitung",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kepulauan Bangka Belitung",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kepulauan Bangka Belitung",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kepulauan Bangka Belitung",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kepulauan Bangka Belitung",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kepulauan Bangka Belitung",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kepulauan Bangka Belitung",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kepulauan Bangka Belitung",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kepulauan Bangka Belitung",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kepulauan Bangka Belitung",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kepulauan Bangka Belitung",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kepulauan Bangka Belitung",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kepulauan Bangka Belitung",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kepulauan Riau",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kepulauan Riau",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kepulauan Riau",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kepulauan Riau",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kepulauan Riau",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kepulauan Riau",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kepulauan Riau",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kepulauan Riau",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kepulauan Riau",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kepulauan Riau",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kepulauan Riau",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kepulauan Riau",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kepulauan Riau",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kepulauan Riau",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kepulauan Riau",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kepulauan Riau",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Kepulauan Riau",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kepulauan Riau",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kepulauan Riau",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kepulauan Riau",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kepulauan Riau",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kepulauan Riau",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kepulauan Riau",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Kepulauan Riau",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Kepulauan Riau",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Lampung",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Lampung",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Lampung",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Lampung",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Lampung",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Lampung",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Lampung",
+      "CommodityName": "Beras",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Lampung",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Lampung",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Lampung",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Lampung",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Lampung",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Lampung",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Lampung",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Lampung",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Lampung",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Lampung",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Lampung",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Lampung",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Lampung",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Lampung",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Lampung",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Lampung",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Lampung",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Lampung",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Lampung",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Lampung",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Lampung",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Maluku",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Maluku",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Maluku",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Maluku",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Maluku",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Maluku",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Maluku",
+      "CommodityName": "Beras",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Maluku",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Maluku",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Maluku",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Maluku",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Maluku",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Maluku",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Maluku",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Maluku",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Maluku",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Maluku",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Maluku",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Maluku",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Maluku",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Maluku",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Maluku",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Maluku",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Maluku",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Maluku",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Maluku",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Maluku Utara",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Maluku Utara",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Maluku Utara",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Maluku Utara",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Maluku Utara",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Maluku Utara",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Maluku Utara",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Maluku Utara",
+      "CommodityName": "Beras",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Maluku Utara",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Maluku Utara",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Maluku Utara",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Maluku Utara",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Maluku Utara",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Maluku Utara",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Maluku Utara",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Maluku Utara",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Maluku Utara",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Maluku Utara",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Maluku Utara",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Maluku Utara",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Maluku Utara",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Maluku Utara",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Maluku Utara",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Maluku Utara",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Maluku Utara",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Maluku Utara",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Maluku Utara",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Barat",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Barat",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Barat",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Barat",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Barat",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Barat",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Barat",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Barat",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Barat",
+      "CommodityName": "Beras",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Barat",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Barat",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Barat",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Barat",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Barat",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Barat",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Barat",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Barat",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Barat",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Barat",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Barat",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Barat",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Barat",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Barat",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Barat",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Barat",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Barat",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Barat",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Barat",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Timur",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Timur",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Timur",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Timur",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Timur",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Timur",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Timur",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Timur",
+      "CommodityName": "Beras",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Timur",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Timur",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Timur",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Timur",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Timur",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Timur",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Timur",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Timur",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Timur",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Timur",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Timur",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Timur",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Timur",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Timur",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Timur",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Timur",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Nusa Tenggara Timur",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Papua",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Papua",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Papua",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Papua",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Papua",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Papua",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Papua",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Papua",
+      "CommodityName": "Beras",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Papua",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Papua",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Papua",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Papua",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Papua",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Papua",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Papua",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Papua",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Papua",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Papua",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Papua",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Papua",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Papua",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Papua",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Papua",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Papua",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Papua",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Papua",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Papua",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Papua Barat",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Papua Barat",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Papua Barat",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Papua Barat",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Papua Barat",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Papua Barat",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Papua Barat",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Papua Barat",
+      "CommodityName": "Beras",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Papua Barat",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Papua Barat",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Papua Barat",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Papua Barat",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Papua Barat",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Papua Barat",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Papua Barat",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Papua Barat",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Papua Barat",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Papua Barat",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Papua Barat",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Papua Barat",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Papua Barat",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Papua Barat",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Papua Barat",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Papua Barat",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Papua Barat",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Papua Barat",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Riau",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Riau",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Riau",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Riau",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Riau",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Riau",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Riau",
+      "CommodityName": "Beras",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Riau",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Riau",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Riau",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Riau",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Riau",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Riau",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Riau",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Riau",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Riau",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Riau",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Riau",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Riau",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Riau",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Riau",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Riau",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Riau",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Riau",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Riau",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Riau",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sulawesi Barat",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Barat",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Barat",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sulawesi Barat",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Barat",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Barat",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Barat",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Barat",
+      "CommodityName": "Beras",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sulawesi Barat",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Barat",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Barat",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sulawesi Barat",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Barat",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Barat",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sulawesi Barat",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Barat",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Barat",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sulawesi Barat",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Barat",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Barat",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sulawesi Barat",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Barat",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Barat",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Barat",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Barat",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Barat",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Barat",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sulawesi Selatan",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Selatan",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Selatan",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sulawesi Selatan",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Selatan",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Selatan",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Selatan",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Selatan",
+      "CommodityName": "Beras",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sulawesi Selatan",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Selatan",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Selatan",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sulawesi Selatan",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Selatan",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Selatan",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sulawesi Selatan",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Selatan",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Selatan",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sulawesi Selatan",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Selatan",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Selatan",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sulawesi Selatan",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Selatan",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Selatan",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sulawesi Selatan",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Selatan",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Selatan",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Selatan",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Selatan",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sulawesi Tengah",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Tengah",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Tengah",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sulawesi Tengah",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Tengah",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Tengah",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Tengah",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Tengah",
+      "CommodityName": "Beras",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sulawesi Tengah",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Tengah",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Tengah",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sulawesi Tengah",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Tengah",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Tengah",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sulawesi Tengah",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Tengah",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Tengah",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sulawesi Tengah",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Tengah",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Tengah",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sulawesi Tengah",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Tengah",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Tengah",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Tengah",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Tengah",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Tengah",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Tengah",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sulawesi Tenggara",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Tenggara",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Tenggara",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sulawesi Tenggara",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Tenggara",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Tenggara",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Tenggara",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Tenggara",
+      "CommodityName": "Beras",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sulawesi Tenggara",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Tenggara",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Tenggara",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sulawesi Tenggara",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Tenggara",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Tenggara",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sulawesi Tenggara",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Tenggara",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Tenggara",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sulawesi Tenggara",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Tenggara",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Tenggara",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sulawesi Tenggara",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Tenggara",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Tenggara",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sulawesi Tenggara",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Tenggara",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Tenggara",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Tenggara",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Tenggara",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sulawesi Utara",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Utara",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Utara",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sulawesi Utara",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Utara",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Utara",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Utara",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Utara",
+      "CommodityName": "Beras",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sulawesi Utara",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Utara",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Utara",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sulawesi Utara",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Utara",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Utara",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sulawesi Utara",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Utara",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Utara",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sulawesi Utara",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Utara",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Utara",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sulawesi Utara",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Utara",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Utara",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sulawesi Utara",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Utara",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Utara",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sulawesi Utara",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sulawesi Utara",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sulawesi Utara",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sumatera Barat",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sumatera Barat",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sumatera Barat",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sumatera Barat",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sumatera Barat",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sumatera Barat",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sumatera Barat",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sumatera Barat",
+      "CommodityName": "Beras",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sumatera Barat",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sumatera Barat",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sumatera Barat",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sumatera Barat",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sumatera Barat",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sumatera Barat",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sumatera Barat",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sumatera Barat",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sumatera Barat",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sumatera Barat",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sumatera Barat",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sumatera Barat",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sumatera Barat",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sumatera Barat",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sumatera Barat",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sumatera Barat",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sumatera Barat",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sumatera Barat",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sumatera Barat",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sumatera Barat",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sumatera Selatan",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sumatera Selatan",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sumatera Selatan",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sumatera Selatan",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sumatera Selatan",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sumatera Selatan",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sumatera Selatan",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sumatera Selatan",
+      "CommodityName": "Beras",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sumatera Selatan",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sumatera Selatan",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sumatera Selatan",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sumatera Selatan",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sumatera Selatan",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sumatera Selatan",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sumatera Selatan",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sumatera Selatan",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sumatera Selatan",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sumatera Selatan",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sumatera Selatan",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sumatera Selatan",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sumatera Selatan",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sumatera Selatan",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sumatera Selatan",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sumatera Selatan",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sumatera Selatan",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sumatera Selatan",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sumatera Selatan",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sumatera Selatan",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sumatera Selatan",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sumatera Utara",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sumatera Utara",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sumatera Utara",
+      "CommodityName": "Bawang Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sumatera Utara",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sumatera Utara",
+      "CommodityName": "Bawang Putih",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sumatera Utara",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sumatera Utara",
+      "CommodityName": "Beras",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sumatera Utara",
+      "CommodityName": "Beras",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sumatera Utara",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sumatera Utara",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sumatera Utara",
+      "CommodityName": "Cabai Merah",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sumatera Utara",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sumatera Utara",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sumatera Utara",
+      "CommodityName": "Cabai Rawit",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sumatera Utara",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sumatera Utara",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sumatera Utara",
+      "CommodityName": "Daging Ayam",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sumatera Utara",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sumatera Utara",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sumatera Utara",
+      "CommodityName": "Daging Sapi",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sumatera Utara",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sumatera Utara",
+      "CommodityName": "Gula Pasir",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sumatera Utara",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sumatera Utara",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sumatera Utara",
+      "CommodityName": "Minyak Goreng",
+      "MarketType": "Produsen"
+    },
+    {
+      "ProvinceName": "Sumatera Utara",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Modern"
+    },
+    {
+      "ProvinceName": "Sumatera Utara",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Pasar Tradisional"
+    },
+    {
+      "ProvinceName": "Sumatera Utara",
+      "CommodityName": "Telur Ayam",
+      "MarketType": "Produsen"
+    }
+  ]
+}

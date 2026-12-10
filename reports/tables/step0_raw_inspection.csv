@@ -1,0 +1,31 @@
+MarketType,CommodityName,FileName,DateColumn,NumRows,NumProvinceCols,MinDate,MaxDate,TotalCells,MissingCells,MissingPct,ZeroOrNegCells
+Pasar Modern,Bawang Merah,final_komoditas_modern_bawang_merah_2022_2026.csv,Date_Param,1493,34,2022-01-01,2026-02-12,50762,0,0.0,0
+Pasar Modern,Bawang Putih,final_komoditas_modern_bawang_putih_2022_2026.csv,Date_Param,1493,34,2022-01-01,2026-02-12,50762,0,0.0,0
+Pasar Modern,Beras,final_komoditas_modern_beras_2022_2026.csv,Date_Param,1493,34,2022-01-01,2026-02-12,50762,0,0.0,0
+Pasar Modern,Cabai Merah,final_komoditas_modern_cabai_merah_2022_2026.csv,Date_Param,1493,34,2022-01-01,2026-02-12,50762,0,0.0,0
+Pasar Modern,Cabai Rawit,final_komoditas_modern_cabai_rawit_2022_2026.csv,Date_Param,1493,34,2022-01-01,2026-02-12,50762,0,0.0,0
+Pasar Modern,Daging Ayam,final_komoditas_modern_daging_ayam_2022_2026.csv,Date_Param,1493,33,2022-01-01,2026-02-12,49269,0,0.0,0
+Pasar Modern,Daging Sapi,final_komoditas_modern_daging_sapi_2022_2026.csv,Date_Param,1493,32,2022-01-01,2026-02-12,47776,0,0.0,0
+Pasar Modern,Gula Pasir,final_komoditas_modern_gula_pasir_2022_2026.csv,Date_Param,1493,34,2022-01-01,2026-02-12,50762,0,0.0,0
+Pasar Modern,Minyak Goreng,final_komoditas_modern_minyak_goreng_2022_2026.csv,Date_Param,1493,34,2022-01-01,2026-02-12,50762,0,0.0,0
+Pasar Modern,Telur Ayam,final_komoditas_modern_telur_ayam_2022_2026.csv,Date_Param,1493,34,2022-01-01,2026-02-12,50762,0,0.0,0
+Pasar Tradisional,Bawang Merah,final_komoditas_tradisional_bawang_merah_2022_2026.csv,Date_Param,1415,34,2022-01-01,2026-02-12,48110,0,0.0,0
+Pasar Tradisional,Bawang Putih,final_komoditas_tradisional_bawang_putih_2022_2026.csv,Date_Param,1415,34,2022-01-01,2026-02-12,48110,0,0.0,0
+Pasar Tradisional,Beras,final_komoditas_tradisional_beras_2022_2026.csv,Date_Param,1415,34,2022-01-01,2026-02-12,48110,0,0.0,0
+Pasar Tradisional,Cabai Merah,final_komoditas_tradisional_cabai_merah_2022_2026.csv,Date_Param,1417,34,2022-01-01,2026-02-12,48178,0,0.0,0
+Pasar Tradisional,Cabai Rawit,final_komoditas_tradisional_cabai_rawit_2022_2026.csv,Date_Param,1417,34,2022-01-01,2026-02-12,48178,0,0.0,0
+Pasar Tradisional,Daging Ayam,final_komoditas_tradisional_daging_ayam_2022_2026.csv,Date_Param,1415,34,2022-01-01,2026-02-12,48110,0,0.0,0
+Pasar Tradisional,Daging Sapi,final_komoditas_tradisional_daging_sapi_2022_2026.csv,Date_Param,1415,34,2022-01-01,2026-02-12,48110,0,0.0,0
+Pasar Tradisional,Gula Pasir,final_komoditas_tradisional_gula_pasir_2022_2026.csv,Date_Param,1415,34,2022-01-01,2026-02-12,48110,0,0.0,0
+Pasar Tradisional,Minyak Goreng,final_komoditas_tradisional_minyak_goreng_2022_2026.csv,Date_Param,1415,34,2022-01-01,2026-02-12,48110,0,0.0,0
+Pasar Tradisional,Telur Ayam,final_komoditas_tradisional_telur_ayam_2022_2026.csv,Date_Param,1415,34,2022-01-01,2026-02-12,48110,0,0.0,0
+Produsen,Bawang Merah,final_komoditas_produsen_bawang_merah_2022_2026.csv,Date_Param,1493,25,2022-01-01,2026-02-12,37325,0,0.0,0
+Produsen,Bawang Putih,final_komoditas_produsen_bawang_putih_2022_2026.csv,Date_Param,1493,2,2022-01-01,2026-02-12,2986,0,0.0,0
+Produsen,Beras,final_komoditas_produsen_beras_2022_2026.csv,Date_Param,1493,32,2022-01-01,2026-02-12,47776,0,0.0,0
+Produsen,Cabai Merah,final_komoditas_produsen_cabai_merah_2022_2026.csv,Date_Param,1493,33,2022-01-01,2026-02-12,49269,0,0.0,0
+Produsen,Cabai Rawit,final_komoditas_produsen_cabai_rawit_2022_2026.csv,Date_Param,1493,32,2022-01-01,2026-02-12,47776,0,0.0,0
+Produsen,Daging Ayam,final_komoditas_produsen_daging_ayam_2022_2026.csv,Date_Param,1493,32,2022-01-01,2026-02-12,47776,0,0.0,0
+Produsen,Daging Sapi,final_komoditas_produsen_daging_sapi_2022_2026.csv,Date_Param,1493,30,2022-01-01,2026-02-12,44790,0,0.0,0
+Produsen,Gula Pasir,final_komoditas_produsen_gula_pasir_2022_2026.csv,Date_Param,1493,14,2022-01-01,2026-02-12,20902,0,0.0,0
+Produsen,Minyak Goreng,final_komoditas_produsen_minyak_goreng_2022_2026.csv,Date_Param,1493,15,2022-01-01,2026-02-12,22395,0,0.0,0
+Produsen,Telur Ayam,final_komoditas_produsen_telur_ayam_2022_2026.csv,Date_Param,1493,33,2022-01-01,2026-02-12,49269,0,0.0,0
