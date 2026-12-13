@@ -1,0 +1,17 @@
+Horizon,level_harga,Model,MAE_Rp,RMSE_Rp,MAPE_Pct
+H1_H7,Produsen,Naive (Lag-1),754.25,2341.41,2.0671
+H1_H7,Produsen,Seasonal Naive (Lag-7),942.86,2658.02,2.5694
+H1_H7,Produsen,LightGBM,721.21,2228.16,2.003
+H1_H7,Produsen,XGBoost,731.48,2222.11,2.0001
+H1_H7,Konsumen,Naive (Lag-1),901.16,2544.41,1.968
+H1_H7,Konsumen,Seasonal Naive (Lag-7),1121.63,3139.13,2.2996
+H1_H7,Konsumen,LightGBM,846.15,2363.06,1.7631
+H1_H7,Konsumen,XGBoost,861.7,2420.02,1.7728
+H1_H30,Produsen,Naive (Lag-1),1283.65,3453.44,3.4935
+H1_H30,Produsen,Seasonal Naive (Lag-7),1434.02,3848.07,3.8807
+H1_H30,Produsen,LightGBM,1244.45,3403.42,3.3985
+H1_H30,Produsen,XGBoost,1343.48,3828.14,3.4748
+H1_H30,Konsumen,Naive (Lag-1),1442.44,4100.62,2.9236
+H1_H30,Konsumen,Seasonal Naive (Lag-7),1615.34,4545.97,3.1607
+H1_H30,Konsumen,LightGBM,1395.43,4129.18,2.6822
+H1_H30,Konsumen,XGBoost,1442.75,4307.48,2.7152

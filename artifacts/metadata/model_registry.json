@@ -1,13 +1,16 @@
 {
-  "target_mode": "delta_from_lag1",
+  "dataset": "Bapanas Panel Harga Pangan (3 Tahun)",
+  "architecture": "3 Global Models per level_harga (Produsen, Pedagang Grosir, Konsumen)",
+  "target_mode": "log1p_delta_from_lag1",
   "cv_scheme": "Date-based Expanding TimeSeriesSplit (3 folds)",
-  "train_start": "2022-01-31",
-  "train_end": "2025-11-12",
-  "test_start": "2025-11-13",
-  "test_end": "2026-02-12",
+  "xgb_training_device": "cuda",
+  "train_start": "2024-01-10",
+  "train_end": "2026-09-12",
+  "test_start": "2026-09-13",
+  "test_end": "2026-12-11",
   "feature_cols": [
-    "ProvinceName",
-    "MarketType",
+    "provinsi",
+    "komoditas_id",
     "lag_1",
     "lag_2",
     "lag_3",
@@ -24,6 +27,7 @@
     "rolling_max_7",
     "pct_change_1",
     "pct_change_7",
+    "ratio_lag1_mean30",
     "day_of_week",
     "day_of_month",
     "month",
@@ -36,142 +40,33 @@
     "cos_dow"
   ],
   "categorical_cols": [
-    "ProvinceName",
-    "MarketType"
+    "provinsi",
+    "komoditas_id"
   ],
-  "categories": {
-    "ProvinceName": [
-      "Aceh",
-      "Bali",
-      "Banten",
-      "Bengkulu",
-      "DI Yogyakarta",
-      "DKI Jakarta",
-      "Gorontalo",
-      "Jambi",
-      "Jawa Barat",
-      "Jawa Tengah",
-      "Jawa Timur",
-      "Kalimantan Barat",
-      "Kalimantan Selatan",
-      "Kalimantan Tengah",
-      "Kalimantan Timur",
-      "Kalimantan Utara",
-      "Kepulauan Bangka Belitung",
-      "Kepulauan Riau",
-      "Lampung",
-      "Maluku",
-      "Maluku Utara",
-      "Nusa Tenggara Barat",
-      "Nusa Tenggara Timur",
-      "Papua",
-      "Papua Barat",
-      "Riau",
-      "Sulawesi Barat",
-      "Sulawesi Selatan",
-      "Sulawesi Tengah",
-      "Sulawesi Tenggara",
-      "Sulawesi Utara",
-      "Sumatera Barat",
-      "Sumatera Selatan",
-      "Sumatera Utara"
-    ],
-    "MarketType": [
-      "Pasar Modern",
-      "Pasar Tradisional",
-      "Produsen"
-    ]
-  },
-  "commodities": {
-    "Bawang Merah": {
-      "slug": "bawang_merah",
-      "lgbm_model_path": "artifacts/models/lgbm_bawang_merah.joblib",
-      "xgb_model_path": "artifacts/models/xgb_bawang_merah.joblib",
-      "lgbm_cv_mae": 259.73,
-      "xgb_cv_mae": 260.13,
-      "selected_best_model": "LightGBM",
-      "selected_model_path": "artifacts/models/lgbm_bawang_merah.joblib"
+  "levels": {
+    "Produsen": {
+      "slug": "produsen",
+      "lgbm_model_path": "artifacts/models/lgbm_produsen.joblib",
+      "xgb_model_path": "artifacts/models/xgb_produsen.joblib",
+      "lgbm_cv_mape_pct": 1.6172,
+      "xgb_cv_mape_pct": 1.619,
+      "lgbm_test_mape_pct": 1.4266,
+      "xgb_test_mape_pct": 1.4323,
+      "cv_selected_model": "LightGBM",
+      "test_best_model": "LightGBM",
+      "selected_model_path": "artifacts/models/lgbm_produsen.joblib"
     },
-    "Bawang Putih": {
-      "slug": "bawang_putih",
-      "lgbm_model_path": "artifacts/models/lgbm_bawang_putih.joblib",
-      "xgb_model_path": "artifacts/models/xgb_bawang_putih.joblib",
-      "lgbm_cv_mae": 154.26,
-      "xgb_cv_mae": 154.14,
-      "selected_best_model": "XGBoost",
-      "selected_model_path": "artifacts/models/xgb_bawang_putih.joblib"
-    },
-    "Beras": {
-      "slug": "beras",
-      "lgbm_model_path": "artifacts/models/lgbm_beras.joblib",
-      "xgb_model_path": "artifacts/models/xgb_beras.joblib",
-      "lgbm_cv_mae": 12.78,
-      "xgb_cv_mae": 12.79,
-      "selected_best_model": "LightGBM",
-      "selected_model_path": "artifacts/models/lgbm_beras.joblib"
-    },
-    "Cabai Merah": {
-      "slug": "cabai_merah",
-      "lgbm_model_path": "artifacts/models/lgbm_cabai_merah.joblib",
-      "xgb_model_path": "artifacts/models/xgb_cabai_merah.joblib",
-      "lgbm_cv_mae": 638.57,
-      "xgb_cv_mae": 639.39,
-      "selected_best_model": "LightGBM",
-      "selected_model_path": "artifacts/models/lgbm_cabai_merah.joblib"
-    },
-    "Cabai Rawit": {
-      "slug": "cabai_rawit",
-      "lgbm_model_path": "artifacts/models/lgbm_cabai_rawit.joblib",
-      "xgb_model_path": "artifacts/models/xgb_cabai_rawit.joblib",
-      "lgbm_cv_mae": 700.96,
-      "xgb_cv_mae": 701.44,
-      "selected_best_model": "LightGBM",
-      "selected_model_path": "artifacts/models/lgbm_cabai_rawit.joblib"
-    },
-    "Daging Ayam": {
-      "slug": "daging_ayam",
-      "lgbm_model_path": "artifacts/models/lgbm_daging_ayam.joblib",
-      "xgb_model_path": "artifacts/models/xgb_daging_ayam.joblib",
-      "lgbm_cv_mae": 157.22,
-      "xgb_cv_mae": 157.48,
-      "selected_best_model": "LightGBM",
-      "selected_model_path": "artifacts/models/lgbm_daging_ayam.joblib"
-    },
-    "Daging Sapi": {
-      "slug": "daging_sapi",
-      "lgbm_model_path": "artifacts/models/lgbm_daging_sapi.joblib",
-      "xgb_model_path": "artifacts/models/xgb_daging_sapi.joblib",
-      "lgbm_cv_mae": 154.62,
-      "xgb_cv_mae": 154.56,
-      "selected_best_model": "XGBoost",
-      "selected_model_path": "artifacts/models/xgb_daging_sapi.joblib"
-    },
-    "Gula Pasir": {
-      "slug": "gula_pasir",
-      "lgbm_model_path": "artifacts/models/lgbm_gula_pasir.joblib",
-      "xgb_model_path": "artifacts/models/xgb_gula_pasir.joblib",
-      "lgbm_cv_mae": 13.48,
-      "xgb_cv_mae": 13.48,
-      "selected_best_model": "LightGBM",
-      "selected_model_path": "artifacts/models/lgbm_gula_pasir.joblib"
-    },
-    "Minyak Goreng": {
-      "slug": "minyak_goreng",
-      "lgbm_model_path": "artifacts/models/lgbm_minyak_goreng.joblib",
-      "xgb_model_path": "artifacts/models/xgb_minyak_goreng.joblib",
-      "lgbm_cv_mae": 20.87,
-      "xgb_cv_mae": 20.85,
-      "selected_best_model": "XGBoost",
-      "selected_model_path": "artifacts/models/xgb_minyak_goreng.joblib"
-    },
-    "Telur Ayam": {
-      "slug": "telur_ayam",
-      "lgbm_model_path": "artifacts/models/lgbm_telur_ayam.joblib",
-      "xgb_model_path": "artifacts/models/xgb_telur_ayam.joblib",
-      "lgbm_cv_mae": 58.35,
-      "xgb_cv_mae": 58.32,
-      "selected_best_model": "XGBoost",
-      "selected_model_path": "artifacts/models/xgb_telur_ayam.joblib"
+    "Konsumen": {
+      "slug": "konsumen",
+      "lgbm_model_path": "artifacts/models/lgbm_konsumen.joblib",
+      "xgb_model_path": "artifacts/models/xgb_konsumen.joblib",
+      "lgbm_cv_mape_pct": 1.5736,
+      "xgb_cv_mape_pct": 1.5764,
+      "lgbm_test_mape_pct": 1.4555,
+      "xgb_test_mape_pct": 1.4551,
+      "cv_selected_model": "LightGBM",
+      "test_best_model": "XGBoost",
+      "selected_model_path": "artifacts/models/lgbm_konsumen.joblib"
     }
   }
 }

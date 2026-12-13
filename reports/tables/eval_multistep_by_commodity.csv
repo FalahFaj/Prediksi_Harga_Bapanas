@@ -1,81 +1,217 @@
-Horizon,CommodityName,Model,MAE_Rp,RMSE_Rp,MAPE_Pct
-H1_H7,Bawang Merah,Naive (Lag-1),956.11,2171.82,1.8424
-H1_H7,Bawang Merah,Seasonal Naive (Lag-7),1497.58,2887.83,2.8322
-H1_H7,Bawang Merah,LightGBM,951.06,2165.93,1.8309
-H1_H7,Bawang Merah,XGBoost,952.72,2165.91,1.8341
-H1_H7,Bawang Putih,Naive (Lag-1),381.72,1223.31,0.8684
-H1_H7,Bawang Putih,Seasonal Naive (Lag-7),650.63,1633.72,1.5005
-H1_H7,Bawang Putih,LightGBM,381.64,1223.26,0.8682
-H1_H7,Bawang Putih,XGBoost,381.67,1223.24,0.8683
-H1_H7,Beras,Naive (Lag-1),22.17,91.71,0.1399
-H1_H7,Beras,Seasonal Naive (Lag-7),35.29,139.14,0.2205
-H1_H7,Beras,LightGBM,21.98,91.58,0.1373
-H1_H7,Beras,XGBoost,22.13,91.67,0.1392
-H1_H7,Cabai Merah,Naive (Lag-1),1572.24,3636.16,2.7798
-H1_H7,Cabai Merah,Seasonal Naive (Lag-7),2728.2,5023.6,4.6339
-H1_H7,Cabai Merah,LightGBM,1552.01,3610.03,2.7392
-H1_H7,Cabai Merah,XGBoost,1560.73,3619.42,2.7532
-H1_H7,Cabai Rawit,Naive (Lag-1),2164.3,5724.42,3.3853
-H1_H7,Cabai Rawit,Seasonal Naive (Lag-7),3728.16,7832.57,5.5349
-H1_H7,Cabai Rawit,LightGBM,2138.69,5690.8,3.3262
-H1_H7,Cabai Rawit,XGBoost,2154.33,5712.29,3.3623
-H1_H7,Daging Ayam,Naive (Lag-1),477.96,1800.47,1.1261
-H1_H7,Daging Ayam,Seasonal Naive (Lag-7),799.22,2246.07,1.8374
-H1_H7,Daging Ayam,LightGBM,476.76,1800.84,1.1222
-H1_H7,Daging Ayam,XGBoost,480.77,1801.24,1.1329
-H1_H7,Daging Sapi,Naive (Lag-1),247.26,1755.4,0.1548
-H1_H7,Daging Sapi,Seasonal Naive (Lag-7),673.36,3412.43,0.4127
-H1_H7,Daging Sapi,LightGBM,246.58,1754.7,0.1543
-H1_H7,Daging Sapi,XGBoost,251.1,1755.92,0.157
-H1_H7,Gula Pasir,Naive (Lag-1),19.43,187.22,0.0898
-H1_H7,Gula Pasir,Seasonal Naive (Lag-7),36.15,234.91,0.1721
-H1_H7,Gula Pasir,LightGBM,19.43,187.21,0.0899
-H1_H7,Gula Pasir,XGBoost,19.43,187.22,0.0898
-H1_H7,Minyak Goreng,Naive (Lag-1),31.21,151.35,0.1425
-H1_H7,Minyak Goreng,Seasonal Naive (Lag-7),70.2,257.69,0.3131
-H1_H7,Minyak Goreng,LightGBM,31.21,151.41,0.1425
-H1_H7,Minyak Goreng,XGBoost,31.21,151.35,0.1425
-H1_H7,Telur Ayam,Naive (Lag-1),190.83,632.1,0.5717
-H1_H7,Telur Ayam,Seasonal Naive (Lag-7),323.2,855.48,0.9478
-H1_H7,Telur Ayam,LightGBM,190.09,631.34,0.569
-H1_H7,Telur Ayam,XGBoost,190.2,631.71,0.5695
-H1_H30,Bawang Merah,Naive (Lag-1),3631.24,5985.62,7.9289
-H1_H30,Bawang Merah,Seasonal Naive (Lag-7),3936.17,6269.26,8.434
-H1_H30,Bawang Merah,LightGBM,3622.59,5972.26,7.9161
-H1_H30,Bawang Merah,XGBoost,3623.88,5974.23,7.9188
-H1_H30,Bawang Putih,Naive (Lag-1),1058.22,2092.89,2.3331
-H1_H30,Bawang Putih,Seasonal Naive (Lag-7),1173.8,2203.81,2.6063
-H1_H30,Bawang Putih,LightGBM,1057.39,2092.23,2.3309
-H1_H30,Bawang Putih,XGBoost,1057.01,2092.06,2.3298
-H1_H30,Beras,Naive (Lag-1),93.4,224.51,0.6426
-H1_H30,Beras,Seasonal Naive (Lag-7),104.03,250.2,0.7076
-H1_H30,Beras,LightGBM,92.87,224.16,0.6353
-H1_H30,Beras,XGBoost,93.31,224.38,0.6412
-H1_H30,Cabai Merah,Naive (Lag-1),6569.01,10838.06,16.684
-H1_H30,Cabai Merah,Seasonal Naive (Lag-7),7200.9,11182.56,17.6928
-H1_H30,Cabai Merah,LightGBM,6542.74,10805.56,16.6028
-H1_H30,Cabai Merah,XGBoost,6547.43,10794.27,16.6244
-H1_H30,Cabai Rawit,Naive (Lag-1),9084.83,15725.25,15.8352
-H1_H30,Cabai Rawit,Seasonal Naive (Lag-7),9968.86,16387.97,16.9841
-H1_H30,Cabai Rawit,LightGBM,9063.11,15701.17,15.788
-H1_H30,Cabai Rawit,XGBoost,9074.47,15714.36,15.8118
-H1_H30,Daging Ayam,Naive (Lag-1),1272.65,2403.75,3.2998
-H1_H30,Daging Ayam,Seasonal Naive (Lag-7),1439.45,2569.71,3.6679
-H1_H30,Daging Ayam,LightGBM,1271.08,2400.83,3.2942
-H1_H30,Daging Ayam,XGBoost,1280.16,2407.27,3.3191
-H1_H30,Daging Sapi,Naive (Lag-1),913.19,2914.44,0.6126
-H1_H30,Daging Sapi,Seasonal Naive (Lag-7),1213.74,3956.55,0.7957
-H1_H30,Daging Sapi,LightGBM,912.59,2912.74,0.6122
-H1_H30,Daging Sapi,XGBoost,914.58,2903.94,0.6134
-H1_H30,Gula Pasir,Naive (Lag-1),83.77,327.56,0.4349
-H1_H30,Gula Pasir,Seasonal Naive (Lag-7),99.57,363.63,0.5115
-H1_H30,Gula Pasir,LightGBM,83.78,327.54,0.4349
-H1_H30,Gula Pasir,XGBoost,83.79,327.56,0.435
-H1_H30,Minyak Goreng,Naive (Lag-1),124.7,345.68,0.5865
-H1_H30,Minyak Goreng,Seasonal Naive (Lag-7),155.24,399.03,0.7195
-H1_H30,Minyak Goreng,LightGBM,124.71,345.73,0.5865
-H1_H30,Minyak Goreng,XGBoost,124.7,345.68,0.5865
-H1_H30,Telur Ayam,Naive (Lag-1),721.54,1369.34,2.2503
-H1_H30,Telur Ayam,Seasonal Naive (Lag-7),818.39,1518.71,2.5328
-H1_H30,Telur Ayam,LightGBM,720.15,1368.07,2.2453
-H1_H30,Telur Ayam,XGBoost,720.51,1368.38,2.2465
+Horizon,komoditas,Model,MAE_Rp,RMSE_Rp,MAPE_Pct
+H1_H7,Bawang Merah,Naive (Lag-1),1386.13,4028.64,3.1356
+H1_H7,Bawang Merah,Seasonal Naive (Lag-7),1410.84,3245.14,3.3056
+H1_H7,Bawang Merah,LightGBM,1153.25,2594.49,2.7089
+H1_H7,Bawang Merah,XGBoost,1156.26,2607.6,2.703
+H1_H7,Bawang Putih Bonggol,Naive (Lag-1),1087.07,3541.88,2.3426
+H1_H7,Bawang Putih Bonggol,Seasonal Naive (Lag-7),989.27,2610.76,2.1455
+H1_H7,Bawang Putih Bonggol,LightGBM,826.31,1948.63,1.8469
+H1_H7,Bawang Putih Bonggol,XGBoost,821.26,1909.35,1.831
+H1_H7,Beras Khusus (Lokal),Naive (Lag-1),220.94,582.45,1.4485
+H1_H7,Beras Khusus (Lokal),Seasonal Naive (Lag-7),207.36,562.64,1.3241
+H1_H7,Beras Khusus (Lokal),LightGBM,188.02,524.39,1.2242
+H1_H7,Beras Khusus (Lokal),XGBoost,188.19,521.07,1.2237
+H1_H7,Beras Medium,Naive (Lag-1),116.0,263.31,0.7977
+H1_H7,Beras Medium,Seasonal Naive (Lag-7),124.97,261.85,0.8581
+H1_H7,Beras Medium,LightGBM,104.83,231.71,0.7169
+H1_H7,Beras Medium,XGBoost,104.07,229.18,0.7119
+H1_H7,Beras Medium Non SPHP,Naive (Lag-1),151.44,365.69,0.9682
+H1_H7,Beras Medium Non SPHP,Seasonal Naive (Lag-7),142.07,318.02,0.9114
+H1_H7,Beras Medium Non SPHP,LightGBM,118.77,294.39,0.7587
+H1_H7,Beras Medium Non SPHP,XGBoost,118.95,291.83,0.7603
+H1_H7,Beras Premium,Naive (Lag-1),108.45,277.06,0.6411
+H1_H7,Beras Premium,Seasonal Naive (Lag-7),117.27,285.85,0.685
+H1_H7,Beras Premium,LightGBM,95.88,237.03,0.5606
+H1_H7,Beras Premium,XGBoost,96.47,238.08,0.5641
+H1_H7,Beras SPHP,Naive (Lag-1),30.73,75.57,0.2409
+H1_H7,Beras SPHP,Seasonal Naive (Lag-7),33.95,73.29,0.2664
+H1_H7,Beras SPHP,LightGBM,29.06,63.01,0.2269
+H1_H7,Beras SPHP,XGBoost,29.06,63.63,0.2267
+H1_H7,Cabai Merah Besar,Naive (Lag-1),3342.72,5463.22,4.8914
+H1_H7,Cabai Merah Besar,Seasonal Naive (Lag-7),4898.17,7647.85,7.0264
+H1_H7,Cabai Merah Besar,LightGBM,3547.14,5725.13,5.0511
+H1_H7,Cabai Merah Besar,XGBoost,3677.42,5957.48,5.1642
+H1_H7,Cabai Merah Keriting,Naive (Lag-1),3517.97,5105.94,4.6309
+H1_H7,Cabai Merah Keriting,Seasonal Naive (Lag-7),5270.03,7332.3,6.8913
+H1_H7,Cabai Merah Keriting,LightGBM,3574.78,5203.23,4.5499
+H1_H7,Cabai Merah Keriting,XGBoost,3706.57,5372.42,4.6558
+H1_H7,Cabai Rawit Merah,Naive (Lag-1),3839.04,6228.83,3.8792
+H1_H7,Cabai Rawit Merah,Seasonal Naive (Lag-7),5233.95,8561.86,5.2562
+H1_H7,Cabai Rawit Merah,LightGBM,4001.78,6575.38,3.9453
+H1_H7,Cabai Rawit Merah,XGBoost,4087.91,6773.59,3.9631
+H1_H7,Daging Ayam Ras,Naive (Lag-1),808.14,1402.46,1.8925
+H1_H7,Daging Ayam Ras,Seasonal Naive (Lag-7),965.14,1637.92,2.2554
+H1_H7,Daging Ayam Ras,LightGBM,746.18,1316.27,1.7299
+H1_H7,Daging Ayam Ras,XGBoost,751.03,1344.27,1.7358
+H1_H7,Daging Kerbau Beku (Impor Luar Negeri),Naive (Lag-1),964.96,2652.96,0.7529
+H1_H7,Daging Kerbau Beku (Impor Luar Negeri),Seasonal Naive (Lag-7),1029.89,2513.39,0.8352
+H1_H7,Daging Kerbau Beku (Impor Luar Negeri),LightGBM,661.78,1578.2,0.5341
+H1_H7,Daging Kerbau Beku (Impor Luar Negeri),XGBoost,695.42,1648.38,0.5619
+H1_H7,Daging Kerbau Segar (Lokal),Naive (Lag-1),1131.75,2275.89,0.7467
+H1_H7,Daging Kerbau Segar (Lokal),Seasonal Naive (Lag-7),1006.68,2204.15,0.6627
+H1_H7,Daging Kerbau Segar (Lokal),LightGBM,867.43,1706.73,0.5692
+H1_H7,Daging Kerbau Segar (Lokal),XGBoost,940.6,1844.5,0.613
+H1_H7,Daging Sapi Murni,Naive (Lag-1),1254.77,3325.45,0.8567
+H1_H7,Daging Sapi Murni,Seasonal Naive (Lag-7),1258.43,3338.22,0.851
+H1_H7,Daging Sapi Murni,LightGBM,1124.34,2880.3,0.7623
+H1_H7,Daging Sapi Murni,XGBoost,1123.35,2817.98,0.7609
+H1_H7,Garam Konsumsi,Naive (Lag-1),288.41,741.32,2.4362
+H1_H7,Garam Konsumsi,Seasonal Naive (Lag-7),280.35,732.38,2.3623
+H1_H7,Garam Konsumsi,LightGBM,235.9,625.04,1.9742
+H1_H7,Garam Konsumsi,XGBoost,232.73,610.19,1.9455
+H1_H7,Gula Konsumsi,Naive (Lag-1),191.95,625.82,0.9288
+H1_H7,Gula Konsumsi,Seasonal Naive (Lag-7),197.07,644.94,0.9468
+H1_H7,Gula Konsumsi,LightGBM,169.33,517.71,0.816
+H1_H7,Gula Konsumsi,XGBoost,172.0,520.74,0.826
+H1_H7,Ikan Bandeng,Naive (Lag-1),1322.11,2689.92,3.0949
+H1_H7,Ikan Bandeng,Seasonal Naive (Lag-7),1618.34,3303.37,3.5615
+H1_H7,Ikan Bandeng,LightGBM,1216.32,2428.82,2.7518
+H1_H7,Ikan Bandeng,XGBoost,1228.62,2451.12,2.7692
+H1_H7,Ikan Kembung,Naive (Lag-1),1277.58,2073.09,2.8784
+H1_H7,Ikan Kembung,Seasonal Naive (Lag-7),1545.93,2457.08,3.518
+H1_H7,Ikan Kembung,LightGBM,1093.19,1765.08,2.4891
+H1_H7,Ikan Kembung,XGBoost,1093.84,1757.61,2.4891
+H1_H7,Ikan Tongkol,Naive (Lag-1),1348.0,2516.0,3.2942
+H1_H7,Ikan Tongkol,Seasonal Naive (Lag-7),1509.72,2805.51,3.7747
+H1_H7,Ikan Tongkol,LightGBM,1178.53,2024.41,2.969
+H1_H7,Ikan Tongkol,XGBoost,1181.12,2023.21,2.9828
+H1_H7,Jagung Tk Peternak,Naive (Lag-1),176.34,402.25,2.4209
+H1_H7,Jagung Tk Peternak,Seasonal Naive (Lag-7),215.54,584.84,2.9403
+H1_H7,Jagung Tk Peternak,LightGBM,155.0,364.14,2.1329
+H1_H7,Jagung Tk Peternak,XGBoost,153.25,362.13,2.115
+H1_H7,Kedelai Biji Kering (Impor),Naive (Lag-1),103.69,218.52,0.8443
+H1_H7,Kedelai Biji Kering (Impor),Seasonal Naive (Lag-7),132.27,384.81,1.0528
+H1_H7,Kedelai Biji Kering (Impor),LightGBM,99.74,251.18,0.8059
+H1_H7,Kedelai Biji Kering (Impor),XGBoost,101.38,262.11,0.8173
+H1_H7,Minyak Goreng Curah,Naive (Lag-1),252.59,514.99,1.2826
+H1_H7,Minyak Goreng Curah,Seasonal Naive (Lag-7),249.28,507.32,1.2649
+H1_H7,Minyak Goreng Curah,LightGBM,194.09,369.88,0.9837
+H1_H7,Minyak Goreng Curah,XGBoost,193.84,366.64,0.9822
+H1_H7,Minyak Goreng Kemasan,Naive (Lag-1),325.38,956.74,1.2491
+H1_H7,Minyak Goreng Kemasan,Seasonal Naive (Lag-7),327.79,923.26,1.2585
+H1_H7,Minyak Goreng Kemasan,LightGBM,264.54,673.98,1.016
+H1_H7,Minyak Goreng Kemasan,XGBoost,266.05,671.72,1.0217
+H1_H7,Minyakita,Naive (Lag-1),271.79,682.18,1.5278
+H1_H7,Minyakita,Seasonal Naive (Lag-7),304.04,712.92,1.6735
+H1_H7,Minyakita,LightGBM,247.39,625.75,1.3747
+H1_H7,Minyakita,XGBoost,246.16,620.83,1.3669
+H1_H7,Telur Ayam Ras,Naive (Lag-1),486.7,1304.21,1.371
+H1_H7,Telur Ayam Ras,Seasonal Naive (Lag-7),554.49,1398.23,1.5751
+H1_H7,Telur Ayam Ras,LightGBM,430.41,1083.8,1.2123
+H1_H7,Telur Ayam Ras,XGBoost,431.88,1081.59,1.2138
+H1_H7,Tepung Terigu (Curah),Naive (Lag-1),143.78,270.27,1.3071
+H1_H7,Tepung Terigu (Curah),Seasonal Naive (Lag-7),166.98,326.74,1.4928
+H1_H7,Tepung Terigu (Curah),LightGBM,130.94,245.13,1.1863
+H1_H7,Tepung Terigu (Curah),XGBoost,133.34,245.89,1.209
+H1_H7,Tepung Terigu Kemasan,Naive (Lag-1),270.4,1106.51,1.7003
+H1_H7,Tepung Terigu Kemasan,Seasonal Naive (Lag-7),224.0,776.21,1.3842
+H1_H7,Tepung Terigu Kemasan,LightGBM,178.53,612.2,1.1415
+H1_H7,Tepung Terigu Kemasan,XGBoost,178.44,594.39,1.1266
+H1_H30,Bawang Merah,Naive (Lag-1),1865.88,4652.61,4.3918
+H1_H30,Bawang Merah,Seasonal Naive (Lag-7),1789.23,3616.94,4.3515
+H1_H30,Bawang Merah,LightGBM,1502.11,2981.92,3.6322
+H1_H30,Bawang Merah,XGBoost,1497.93,2978.68,3.6171
+H1_H30,Bawang Putih Bonggol,Naive (Lag-1),1420.36,4211.81,3.0786
+H1_H30,Bawang Putih Bonggol,Seasonal Naive (Lag-7),1275.58,3137.05,2.7922
+H1_H30,Bawang Putih Bonggol,LightGBM,1114.86,2502.12,2.4897
+H1_H30,Bawang Putih Bonggol,XGBoost,1083.99,2425.57,2.4126
+H1_H30,Beras Khusus (Lokal),Naive (Lag-1),272.53,699.66,1.7854
+H1_H30,Beras Khusus (Lokal),Seasonal Naive (Lag-7),267.64,676.03,1.7255
+H1_H30,Beras Khusus (Lokal),LightGBM,239.34,631.16,1.5565
+H1_H30,Beras Khusus (Lokal),XGBoost,240.79,623.57,1.5633
+H1_H30,Beras Medium,Naive (Lag-1),157.09,377.8,1.0854
+H1_H30,Beras Medium,Seasonal Naive (Lag-7),165.01,363.56,1.137
+H1_H30,Beras Medium,LightGBM,140.48,328.26,0.968
+H1_H30,Beras Medium,XGBoost,139.57,324.12,0.961
+H1_H30,Beras Medium Non SPHP,Naive (Lag-1),195.29,487.38,1.249
+H1_H30,Beras Medium Non SPHP,Seasonal Naive (Lag-7),176.72,418.72,1.1372
+H1_H30,Beras Medium Non SPHP,LightGBM,156.07,404.27,0.9996
+H1_H30,Beras Medium Non SPHP,XGBoost,158.5,404.17,1.0163
+H1_H30,Beras Premium,Naive (Lag-1),155.42,423.05,0.9209
+H1_H30,Beras Premium,Seasonal Naive (Lag-7),161.12,401.96,0.9485
+H1_H30,Beras Premium,LightGBM,139.47,369.59,0.8201
+H1_H30,Beras Premium,XGBoost,140.47,370.3,0.8259
+H1_H30,Beras SPHP,Naive (Lag-1),40.19,88.06,0.3156
+H1_H30,Beras SPHP,Seasonal Naive (Lag-7),42.89,91.49,0.3368
+H1_H30,Beras SPHP,LightGBM,37.05,75.64,0.2904
+H1_H30,Beras SPHP,XGBoost,36.66,75.57,0.2872
+H1_H30,Cabai Merah Besar,Naive (Lag-1),6238.17,9572.05,9.0195
+H1_H30,Cabai Merah Besar,Seasonal Naive (Lag-7),7680.66,11246.45,10.9408
+H1_H30,Cabai Merah Besar,LightGBM,6527.61,10036.77,9.1622
+H1_H30,Cabai Merah Besar,XGBoost,6827.31,10462.03,9.3993
+H1_H30,Cabai Merah Keriting,Naive (Lag-1),7248.31,10888.16,9.2818
+H1_H30,Cabai Merah Keriting,Seasonal Naive (Lag-7),8813.9,12506.75,11.2062
+H1_H30,Cabai Merah Keriting,LightGBM,7583.86,11279.37,9.254
+H1_H30,Cabai Merah Keriting,XGBoost,8087.49,11924.13,9.6988
+H1_H30,Cabai Rawit Merah,Naive (Lag-1),7272.14,10895.78,7.5508
+H1_H30,Cabai Rawit Merah,Seasonal Naive (Lag-7),8160.67,12388.49,8.4034
+H1_H30,Cabai Rawit Merah,LightGBM,7563.46,12062.47,7.6073
+H1_H30,Cabai Rawit Merah,XGBoost,7932.69,12652.57,7.8312
+H1_H30,Daging Ayam Ras,Naive (Lag-1),1360.98,2114.85,3.3231
+H1_H30,Daging Ayam Ras,Seasonal Naive (Lag-7),1477.86,2291.89,3.5817
+H1_H30,Daging Ayam Ras,LightGBM,1238.7,1924.84,3.0118
+H1_H30,Daging Ayam Ras,XGBoost,1242.99,1916.77,3.0175
+H1_H30,Daging Kerbau Beku (Impor Luar Negeri),Naive (Lag-1),1064.27,2361.3,0.864
+H1_H30,Daging Kerbau Beku (Impor Luar Negeri),Seasonal Naive (Lag-7),1450.5,3542.34,1.1735
+H1_H30,Daging Kerbau Beku (Impor Luar Negeri),LightGBM,1098.73,2398.26,0.8927
+H1_H30,Daging Kerbau Beku (Impor Luar Negeri),XGBoost,1131.76,2503.77,0.919
+H1_H30,Daging Kerbau Segar (Lokal),Naive (Lag-1),1346.84,2703.28,0.8965
+H1_H30,Daging Kerbau Segar (Lokal),Seasonal Naive (Lag-7),1211.13,2594.75,0.7999
+H1_H30,Daging Kerbau Segar (Lokal),LightGBM,1048.55,2217.94,0.6942
+H1_H30,Daging Kerbau Segar (Lokal),XGBoost,1207.63,2508.23,0.7907
+H1_H30,Daging Sapi Murni,Naive (Lag-1),1340.15,3025.23,0.9208
+H1_H30,Daging Sapi Murni,Seasonal Naive (Lag-7),1488.44,3519.2,1.0086
+H1_H30,Daging Sapi Murni,LightGBM,1229.11,2646.22,0.8376
+H1_H30,Daging Sapi Murni,XGBoost,1239.63,2668.13,0.8437
+H1_H30,Garam Konsumsi,Naive (Lag-1),324.47,839.09,2.7656
+H1_H30,Garam Konsumsi,Seasonal Naive (Lag-7),324.02,884.09,2.7069
+H1_H30,Garam Konsumsi,LightGBM,263.46,708.53,2.2152
+H1_H30,Garam Konsumsi,XGBoost,260.51,700.11,2.1821
+H1_H30,Gula Konsumsi,Naive (Lag-1),243.09,631.05,1.1861
+H1_H30,Gula Konsumsi,Seasonal Naive (Lag-7),254.21,689.38,1.2163
+H1_H30,Gula Konsumsi,LightGBM,223.61,524.98,1.0833
+H1_H30,Gula Konsumsi,XGBoost,227.81,533.91,1.1012
+H1_H30,Ikan Bandeng,Naive (Lag-1),1812.45,3611.76,4.1875
+H1_H30,Ikan Bandeng,Seasonal Naive (Lag-7),1863.42,3739.46,4.1402
+H1_H30,Ikan Bandeng,LightGBM,1598.8,3164.98,3.6254
+H1_H30,Ikan Bandeng,XGBoost,1589.87,3143.87,3.5959
+H1_H30,Ikan Kembung,Naive (Lag-1),1718.35,2914.06,3.9414
+H1_H30,Ikan Kembung,Seasonal Naive (Lag-7),1868.78,3042.38,4.3011
+H1_H30,Ikan Kembung,LightGBM,1514.41,2533.64,3.5086
+H1_H30,Ikan Kembung,XGBoost,1512.79,2527.76,3.5036
+H1_H30,Ikan Tongkol,Naive (Lag-1),1720.1,3343.1,4.2787
+H1_H30,Ikan Tongkol,Seasonal Naive (Lag-7),1813.3,3370.79,4.5919
+H1_H30,Ikan Tongkol,LightGBM,1530.72,2936.92,3.8942
+H1_H30,Ikan Tongkol,XGBoost,1530.87,2914.06,3.9038
+H1_H30,Jagung Tk Peternak,Naive (Lag-1),234.72,477.12,3.0725
+H1_H30,Jagung Tk Peternak,Seasonal Naive (Lag-7),278.82,662.01,3.6141
+H1_H30,Jagung Tk Peternak,LightGBM,211.96,447.68,2.7616
+H1_H30,Jagung Tk Peternak,XGBoost,209.25,442.65,2.7296
+H1_H30,Kedelai Biji Kering (Impor),Naive (Lag-1),147.97,274.38,1.1901
+H1_H30,Kedelai Biji Kering (Impor),Seasonal Naive (Lag-7),176.64,411.62,1.3996
+H1_H30,Kedelai Biji Kering (Impor),LightGBM,152.64,307.32,1.2197
+H1_H30,Kedelai Biji Kering (Impor),XGBoost,155.06,319.78,1.237
+H1_H30,Minyak Goreng Curah,Naive (Lag-1),300.92,599.7,1.5358
+H1_H30,Minyak Goreng Curah,Seasonal Naive (Lag-7),295.53,570.82,1.5055
+H1_H30,Minyak Goreng Curah,LightGBM,240.76,451.81,1.23
+H1_H30,Minyak Goreng Curah,XGBoost,238.66,445.21,1.2194
+H1_H30,Minyak Goreng Kemasan,Naive (Lag-1),372.56,1059.68,1.4209
+H1_H30,Minyak Goreng Kemasan,Seasonal Naive (Lag-7),372.01,1039.98,1.4083
+H1_H30,Minyak Goreng Kemasan,LightGBM,298.23,759.09,1.1315
+H1_H30,Minyak Goreng Kemasan,XGBoost,300.36,761.93,1.1386
+H1_H30,Minyakita,Naive (Lag-1),386.1,1064.05,2.1437
+H1_H30,Minyakita,Seasonal Naive (Lag-7),402.34,1062.52,2.1944
+H1_H30,Minyakita,LightGBM,355.89,990.55,1.9519
+H1_H30,Minyakita,XGBoost,354.67,981.99,1.9428
+H1_H30,Telur Ayam Ras,Naive (Lag-1),667.27,1516.34,1.9799
+H1_H30,Telur Ayam Ras,Seasonal Naive (Lag-7),714.49,1557.37,2.1256
+H1_H30,Telur Ayam Ras,LightGBM,617.01,1331.35,1.8487
+H1_H30,Telur Ayam Ras,XGBoost,615.41,1321.81,1.84
+H1_H30,Tepung Terigu (Curah),Naive (Lag-1),201.57,373.88,1.83
+H1_H30,Tepung Terigu (Curah),Seasonal Naive (Lag-7),222.09,411.91,1.9999
+H1_H30,Tepung Terigu (Curah),LightGBM,195.53,355.45,1.7803
+H1_H30,Tepung Terigu (Curah),XGBoost,199.05,356.81,1.8151
+H1_H30,Tepung Terigu Kemasan,Naive (Lag-1),309.6,1167.69,1.9519
+H1_H30,Tepung Terigu Kemasan,Seasonal Naive (Lag-7),275.96,960.06,1.7036
+H1_H30,Tepung Terigu Kemasan,LightGBM,221.84,682.77,1.4084
+H1_H30,Tepung Terigu Kemasan,XGBoost,222.72,683.31,1.4037

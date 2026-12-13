@@ -1,17 +1,17 @@
 Horizon,Model,N_Samples,MAE_Rp,RMSE_Rp,MAPE_Pct
-Horizon 1–7 Hari (Avg),Naive (Lag-1),19425,635.24,2508.02,1.1554
-Horizon 1–7 Hari (Avg),Seasonal Naive (Lag-7),19425,1104.77,3502.81,1.9128
-Horizon 1–7 Hari (Avg),LightGBM,19425,629.45,2495.04,1.1423
-Horizon 1–7 Hari (Avg),XGBoost,19425,633.18,2501.95,1.1497
-Exact H+7,Naive (Lag-1),2775,1115.97,3377.13,2.0161
-Exact H+7,Seasonal Naive (Lag-7),2775,1115.97,3377.13,2.0161
-Exact H+7,LightGBM,2775,1107.57,3359.07,1.9973
-Exact H+7,XGBoost,2775,1112.64,3368.28,2.0078
-Horizon 1–30 Hari (Avg),Naive (Lag-1),83250,2483.06,6724.81,5.3305
-Horizon 1–30 Hari (Avg),Seasonal Naive (Lag-7),83250,2751.94,7044.38,5.7513
-Horizon 1–30 Hari (Avg),LightGBM,83250,2476.47,6711.58,5.3131
-Horizon 1–30 Hari (Avg),XGBoost,83250,2479.58,6712.96,5.3218
-Exact H+30,Naive (Lag-1),2775,4270.98,9757.09,8.9801
-Exact H+30,Seasonal Naive (Lag-7),2775,4404.86,9907.18,9.1037
-Exact H+30,LightGBM,2775,4264.7,9735.97,8.9607
-Exact H+30,XGBoost,2775,4268.4,9739.24,8.9719
+Rata-rata H+1 s/d H+7,Naive (Lag-1),23310,876.1,2510.94,1.9849
+Rata-rata H+1 s/d H+7,Seasonal Naive (Lag-7),23310,1091.14,3062.42,2.3456
+Rata-rata H+1 s/d H+7,LightGBM,23310,824.84,2340.6,1.804
+Rata-rata H+1 s/d H+7,XGBoost,23310,839.49,2387.42,1.8116
+Tepat H+7,Naive (Lag-1),3330,1002.51,2771.54,2.2128
+Tepat H+7,Seasonal Naive (Lag-7),3330,1002.51,2771.54,2.2128
+Tepat H+7,LightGBM,3330,983.7,2750.8,2.0984
+Tepat H+7,XGBoost,3330,1017.99,2874.19,2.1241
+Rata-rata H+1 s/d H+30,Naive (Lag-1),99900,1415.36,3997.65,3.0208
+Rata-rata H+1 s/d H+30,Seasonal Naive (Lag-7),99900,1584.41,4434.71,3.2835
+Rata-rata H+1 s/d H+30,LightGBM,99900,1369.68,4014.68,2.8044
+Rata-rata H+1 s/d H+30,XGBoost,99900,1425.81,4229.56,2.8448
+Tepat H+30,Naive (Lag-1),3330,2049.14,5549.76,4.0763
+Tepat H+30,Seasonal Naive (Lag-7),3330,2278.67,6131.64,4.4452
+Tepat H+30,LightGBM,3330,2098.28,5932.89,3.9608
+Tepat H+30,XGBoost,3330,2250.72,6398.55,4.1047

@@ -1,0 +1,55 @@
+level_harga_id,level_harga,komoditas_id,komoditas,satuan
+1,Produsen,2,GKP Tingkat Petani,Rp/Kg
+1,Produsen,4,GKG Tingkat Penggilingan,Rp/Kg
+1,Produsen,5,Beras Medium Penggilingan,Rp/Kg
+1,Produsen,6,Beras Premium Penggilingan,Rp/Kg
+1,Produsen,7,Jagung Pipilan Kering,Rp/Kg
+1,Produsen,8,Kedelai Biji Kering (Lokal),Rp/Kg
+1,Produsen,9,Bawang Merah,Rp/Kg
+1,Produsen,10,Cabai Merah Keriting,Rp/Kg
+1,Produsen,11,Cabai Rawit Merah,Rp/Kg
+1,Produsen,12,Sapi (Hidup),Rp/Kg
+1,Produsen,13,Ayam Ras Pedaging (Hidup),Rp/Kg
+1,Produsen,14,Telur Ayam Ras,Rp/Kg
+1,Produsen,125,Cabai Merah Besar,Rp/Kg
+1,Produsen,148,Gula Konsumsi di Petani/Pabrik Gula,Rp/Kg
+2,Pedagang Grosir,15,Beras Premium,Rp/Kg
+2,Pedagang Grosir,16,Beras Medium,Rp/Kg
+2,Pedagang Grosir,17,Kedelai Biji Kering (Impor),Rp/Kg
+2,Pedagang Grosir,18,Bawang Merah,Rp/Kg
+2,Pedagang Grosir,19,Bawang Putih Bonggol,Rp/Kg
+2,Pedagang Grosir,20,Cabai Merah Keriting,Rp/Kg
+2,Pedagang Grosir,21,Cabai Rawit Merah,Rp/Kg
+2,Pedagang Grosir,22,Daging Sapi Murni Tingkat Pemotong/RPH,Rp/Kg
+2,Pedagang Grosir,23,Daging Ayam Ras,Rp/Kg
+2,Pedagang Grosir,24,Telur Ayam Ras,Rp/Kg
+2,Pedagang Grosir,25,Gula Konsumsi,Rp/Kg
+2,Pedagang Grosir,26,Minyak Goreng Kemasan Sederhana,Rp/Liter
+2,Pedagang Grosir,103,Jagung Tk Peternak,Rp/Kg
+3,Konsumen,27,Beras Premium,Rp/Kg
+3,Konsumen,28,Beras Medium,Rp/Kg
+3,Konsumen,29,Kedelai Biji Kering (Impor),Rp/Kg
+3,Konsumen,30,Bawang Merah,Rp/Kg
+3,Konsumen,31,Bawang Putih Bonggol,Rp/Kg
+3,Konsumen,32,Cabai Merah Keriting,Rp/Kg
+3,Konsumen,33,Cabai Rawit Merah,Rp/Kg
+3,Konsumen,34,Daging Sapi Murni,Rp/Kg
+3,Konsumen,35,Daging Ayam Ras,Rp/Kg
+3,Konsumen,36,Telur Ayam Ras,Rp/Kg
+3,Konsumen,37,Gula Konsumsi,Rp/Kg
+3,Konsumen,38,Minyak Goreng Kemasan,Rp/Liter
+3,Konsumen,40,Tepung Terigu (Curah),Rp/Kg
+3,Konsumen,101,Minyak Goreng Curah,Rp/Liter
+3,Konsumen,102,Jagung Tk Peternak,Rp/Kg
+3,Konsumen,104,Ikan Kembung,Rp/Kg
+3,Konsumen,105,Ikan Tongkol,Rp/Kg
+3,Konsumen,106,Ikan Bandeng,Rp/Kg
+3,Konsumen,107,Garam Konsumsi,Rp/Kg
+3,Konsumen,108,Tepung Terigu Kemasan,Rp/Kg
+3,Konsumen,109,Beras SPHP,Rp/Kg
+3,Konsumen,126,Cabai Merah Besar,Rp/Kg
+3,Konsumen,127,Minyakita,Rp/Liter
+3,Konsumen,149,Daging Kerbau Beku (Impor Luar Negeri),Rp/Kg
+3,Konsumen,152,Daging Kerbau Segar (Lokal),Rp/Kg
+3,Konsumen,165,Beras Medium Non SPHP,Rp/Kg
+3,Konsumen,166,Beras Khusus (Lokal),Rp/Kg

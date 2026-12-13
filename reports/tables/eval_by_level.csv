@@ -1,0 +1,9 @@
+level_harga,Model,N_Samples,MAE_Rp,RMSE_Rp,MAPE_Pct
+Produsen,Naive (Lag-1),17134,499.55,1685.22,1.4846
+Produsen,Seasonal Naive (Lag-7),17134,928.76,2527.0,2.5981
+Produsen,LightGBM,17134,487.02,1625.47,1.4266
+Produsen,XGBoost,17134,492.82,1621.38,1.4323
+Konsumen,Naive (Lag-1),82880,730.33,2481.29,1.6449
+Konsumen,Seasonal Naive (Lag-7),82880,1138.02,3352.55,2.3216
+Konsumen,LightGBM,82880,662.3,2193.92,1.4555
+Konsumen,XGBoost,82880,664.94,2188.99,1.4551
