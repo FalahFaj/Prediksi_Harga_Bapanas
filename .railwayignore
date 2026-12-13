@@ -1,0 +1,9 @@
+# File besar khusus riset/training offline (jangan ikut ter-deploy ke Railway)
+data/
+notebooks/
+reports/
+*.csv
+*.db
+__pycache__/
+.venv/
+.git/

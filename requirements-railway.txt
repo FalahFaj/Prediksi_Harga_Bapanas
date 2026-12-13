@@ -1,0 +1,20 @@
+# Backend Web & Scheduler (Ringan untuk Railway Free Plan)
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+pydantic>=2.9.0
+apscheduler>=3.10.4
+tzdata>=2024.1
+
+# Database (PostgreSQL di Railway/Supabase + fallback SQLite lokal)
+sqlalchemy>=2.0.35
+psycopg2-binary>=2.9.9
+
+# Core Data & Inferensi Model (tanpa shap/matplotlib/seaborn/jupyter)
+pandas>=2.1.0
+numpy>=1.26.0
+pyarrow>=14.0.0
+joblib>=1.3.0
+scikit-learn>=1.4.0
+lightgbm>=4.3.0
+xgboost>=2.0.0
+requests>=2.31.0
